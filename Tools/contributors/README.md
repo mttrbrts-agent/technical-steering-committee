@@ -20,6 +20,6 @@ that has read permissions to all the Accord Project repositories as well as thei
 npm start
 ```
 
-A file `contributors.csv` is created which can be manually uploaded to Helios Voting to define a ballot for an election.
+A file `contributors.csv` is created which can be manually uploaded to Helios Voting to define a ballot for an election. Bot accounts, and commits whose author has no linked GitHub account, are left out. Under the [TSC Elections policy](https://github.com/accordproject/governance/blob/main/policies/tsc-elections.md), run it on the day voting opens.
 
 Note that the `contributors.csv` file should be committed to this repository so we have an auditable log of who was invited to cast a vote in an election.

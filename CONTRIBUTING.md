@@ -14,4 +14,4 @@ Earlier versions of this file listed *Committers*. That role is now called *Main
 
 ## TSC elections
 
-Any individual who has made at least one commit to an Accord Project repository may vote in TSC elections (Charter, section 5(b)). Nominations are made with the [TSC nomination](https://github.com/accordproject/technical-steering-committee/issues/new?template=nomination.md) issue template.
+Any individual who has made at least one commit to an Accord Project repository may vote in TSC elections (Charter, section 5(b)). Nominations are made with the [TSC nomination](https://github.com/accordproject/technical-steering-committee/issues/new?template=nomination.md) issue template. What a nomination needs, what TSC members commit to, and how vacancies are filled are set out in the [TSC Elections policy](https://github.com/accordproject/governance/blob/main/policies/tsc-elections.md).
